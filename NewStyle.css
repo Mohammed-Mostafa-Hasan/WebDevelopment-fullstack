@@ -1,0 +1,16 @@
+body {
+  background-color: rgb(66, 60, 60);
+  font-size: 30px;
+  text-align: center;
+}
+
+ul {
+ /* This centers the entire list block within the body */
+  display: inline-block;
+  
+  /* Reset text-align to ensure text aligns to the left of the bullet */
+  text-align: left;
+  
+
+ 
+}
